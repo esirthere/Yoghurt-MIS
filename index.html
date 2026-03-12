@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yoghurt Production MIS</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+<div class="sidebar">
+<h2>Yoghurt MIS</h2>
+
+<ul>
+<li onclick="showSection('dashboard')">Dashboard</li>
+<li onclick="showSection('raw')">Raw Materials</li>
+<li onclick="showSection('production')">Production</li>
+<li onclick="showSection('inventory')">Inventory</li>
+<li onclick="showSection('reports')">Reports</li>
+</ul>
+
+</div>
+
+<!-- Main Content -->
+<div class="main">
+
+<header>
+<h1>Yoghurt Production Management Information System</h1>
+</header>
+
+<!-- Dashboard -->
+<section id="dashboard" class="section active">
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Milk</h3>
+<p id="milkTotal">0 Litres</p>
+</div>
+
+<div class="card">
+<h3>Production Batches</h3>
+<p id="batchTotal">0</p>
+</div>
+
+<div class="card">
+<h3>Inventory Items</h3>
+<p id="inventoryTotal">0</p>
+</div>
+
+<div class="card">
+<h3>Daily Production</h3>
+<p id="dailyOutput">0 Cups</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Raw Materials -->
+<section id="raw" class="section">
+
+<h2>Raw Materials</h2>
+
+<table>
+<tr>
+<th>Material</th>
+<th>Quantity</th>
+</tr>
+
+<tr>
+<td>Milk</td>
+<td id="milk">100</td>
+</tr>
+
+<tr>
+<td>Sugar</td>
+<td id="sugar">50</td>
+</tr>
+
+<tr>
+<td>Starter Culture</td>
+<td id="culture">20</td>
+</tr>
+
+<tr>
+<td>Flavor</td>
+<td id="flavor">15</td>
+</tr>
+
+</table>
+
+</section>
+
+<!-- Production -->
+<section id="production" class="section">
+
+<h2>Production Batch Entry</h2>
+
+<form id="batchForm">
+
+<label>Milk Used (Litres)</label>
+<input type="number" id="milkUsed" required>
+
+<label>Sugar Used</label>
+<input type="number" id="sugarUsed">
+
+<label>Flavour Used</label>
+<input type="number" id="flavourUsed">
+
+<label>Output Cups</label>
+<input type="number" id="outputCups">
+
+<button type="submit">Record Batch</button>
+
+</form>
+
+</section>
+
+<!-- Inventory -->
+<section id="inventory" class="section">
+
+<h2>Inventory Status</h2>
+
+<table id="inventoryTable">
+<tr>
+<th>Product</th>
+<th>Quantity</th>
+</tr>
+
+<tr>
+<td>Strawberry Yoghurt</td>
+<td>120</td>
+</tr>
+
+<tr>
+<td>Vanilla Yoghurt</td>
+<td>90</td>
+</tr>
+
+<tr>
+<td>Plain Yoghurt</td>
+<td>150</td>
+</tr>
+
+</table>
+
+</section>
+
+<!-- Reports -->
+<section id="reports" class="section">
+
+<h2>Production Reports</h2>
+
+<ul>
+<li>Daily Production Report</li>
+<li>Inventory Status Report</li>
+<li>Quality Control Report</li>
+<li>Cost and Profit Analysis</li>
+<li>Reorder Alerts</li>
+</ul>
+
+</section>
+
+</div>
+</div>
+
+</body>
+</html>
